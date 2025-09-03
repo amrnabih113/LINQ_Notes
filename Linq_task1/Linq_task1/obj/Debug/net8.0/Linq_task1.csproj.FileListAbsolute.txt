@@ -1,0 +1,15 @@
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\bin\Debug\net8.0\Linq_task1.exe
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\bin\Debug\net8.0\Linq_task1.deps.json
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\bin\Debug\net8.0\Linq_task1.runtimeconfig.json
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\bin\Debug\net8.0\Linq_task1.dll
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\bin\Debug\net8.0\Linq_task1.pdb
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.AssemblyInfoInputs.cache
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.AssemblyInfo.cs
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.csproj.CoreCompileInputs.cache
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.sourcelink.json
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.dll
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\refint\Linq_task1.dll
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.pdb
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\Linq_task1.genruntimeconfig.cache
+D:\Amr\C_Sharp_Notes\Linq_task1\Linq_task1\obj\Debug\net8.0\ref\Linq_task1.dll
